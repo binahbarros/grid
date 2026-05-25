@@ -1,0 +1,45 @@
+* {
+   box-sizing: border-box;
+   padding: 0%;
+   margin: 0%;
+}
+
+.container{
+    display: grid;
+    height: 100vh;
+    grid-template-columns: 0.5fr 1fr 1fr;
+    gap: 10px;
+
+    grid-template-areas:
+    "topo topo topo"
+    "aside conteudo conteudo"
+    "aside seção1 seção2"
+    "rodape rodape rodape"
+    ;
+}
+.item1{
+    grid-area: topo;
+    background-color: aqua;
+}
+
+.item2{
+    grid-area: aside;
+    background-color: chartreuse;
+
+}
+.item3{
+    grid-area: conteudo;
+    background-color: blueviolet;
+}
+.item4{
+    grid-area: seção1;
+    background-color: crimson;
+}
+.item5{
+    grid-area: seção2;
+    background-color: darkgoldenrod;
+}
+.item6{
+    grid-area: rodape;
+    background-color: darkred;
+}
